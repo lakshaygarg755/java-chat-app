@@ -1,0 +1,25 @@
+# Compiled class files
+bin/
+*.class
+
+# Log files
+*.log
+
+# IDE specific files
+.DS_Store
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS specific
+Thumbs.db
+
+# Logs directory
+CHATROOM/
